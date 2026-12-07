@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>UI Automate</string>
+    <key>CFBundleDisplayName</key>
+    <string>UI Automate</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.uiautomate.assistant</string>
+    <key>CFBundleExecutable</key>
+    <string>UIAutomate</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>UI Automate listens when you press the mic or go live, so you can give it tasks by voice. Speech is recognized on this Mac.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>UI Automate turns what you say into tasks, using on-device speech recognition.</string>
+    <key>UIAEngineRoot</key>
+    <string>__ENGINE_ROOT__</string>
+</dict>
+</plist>
